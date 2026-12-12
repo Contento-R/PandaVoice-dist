@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.77",
-  "name": "PandaVoiceApp-v1.9.77-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.77/PandaVoiceApp-v1.9.77-update.zip",
-  "sha256": "950521828cd988aa073035330e027c56bcf9e8322aa82fb59ccb211d5a42e600",
-  "notes": "v1.9.77: GigaAM ставится без torchaudio; не встала модель — возврат к стандартной"
+  "version": "v1.9.78",
+  "name": "PandaVoiceApp-v1.9.78-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.78/PandaVoiceApp-v1.9.78-update.zip",
+  "sha256": "b2d1a8a54a7637a18ea75c74001d43a906edcd5fc505eeab11529229a45244ef",
+  "notes": "dictation-app v1.9.78: замер «стоп → вставка» и запуск без сети"
 }
