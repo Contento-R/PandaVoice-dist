@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.75",
-  "name": "PandaVoiceApp-v1.9.75-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.75/PandaVoiceApp-v1.9.75-update.zip",
-  "sha256": "1fc306231a064bf71839b0f03cbff4ebb20b96b609cbea0367eeeefdb3f44d9b",
-  "notes": "v1.9.75: распознавание файлов для других программ на этом ПК"
+  "version": "v1.9.76",
+  "name": "PandaVoiceApp-v1.9.76-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.76/PandaVoiceApp-v1.9.76-update.zip",
+  "sha256": "112d7bbe8f8b748cd53e9e46afdee9b71f5ca9f343dc902c1c59d4639ee4f10b",
+  "notes": "v1.9.76: GigaAM v4 со знаками препинания, личный лексикон, согласование окончаний"
 }
