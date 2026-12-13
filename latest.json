@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.86",
-  "name": "PandaVoiceApp-v1.9.86-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.86/PandaVoiceApp-v1.9.86-update.zip",
-  "sha256": "70cc8b0c27d61070b26d773158661fb16d782954b68443aa6346459ba236018e",
-  "notes": "dictation-app v1.9.86: полоса записи Ауры — капсула с тенью и чётким шрифтом"
+  "version": "v1.9.87",
+  "name": "PandaVoiceApp-v1.9.87-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.87/PandaVoiceApp-v1.9.87-update.zip",
+  "sha256": "b798e1ba9be770939a1e6845ab0da7341275da7e8404172d665f734cda291cbc",
+  "notes": "dictation-app v1.9.87: капс, хвосты «Terminalуа», честные «Свои правки», CEX/DEX/API на слух, косвенный вопрос"
 }
