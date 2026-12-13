@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.83",
-  "name": "PandaVoiceApp-v1.9.83-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.83/PandaVoiceApp-v1.9.83-update.zip",
-  "sha256": "d76e82fe9ffb2932789d22e7e257117bbfae50722146c64262aea2c7f5c2ff51",
-  "notes": "dictation-app v1.9.83: знаки GigaAM v4 не перебивает Silero; длинные записи при живом транскрипте"
+  "version": "v1.9.84",
+  "name": "PandaVoiceApp-v1.9.84-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.84/PandaVoiceApp-v1.9.84-update.zip",
+  "sha256": "f8078c751efb18672f6ec7c4b2f45bb79915d7eb4044bcc2ae1ccbb40756b341",
+  "notes": "dictation-app v1.9.84: в отчёте замера список частых расхождений слов"
 }
