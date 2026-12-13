@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.84",
-  "name": "PandaVoiceApp-v1.9.84-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.84/PandaVoiceApp-v1.9.84-update.zip",
-  "sha256": "f8078c751efb18672f6ec7c4b2f45bb79915d7eb4044bcc2ae1ccbb40756b341",
-  "notes": "dictation-app v1.9.84: в отчёте замера список частых расхождений слов"
+  "version": "v1.9.85",
+  "name": "PandaVoiceApp-v1.9.85-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.85/PandaVoiceApp-v1.9.85-update.zip",
+  "sha256": "5cab918e0ff9f1600335720e136516d3b69d6223719b15146614f1a1b5226f25",
+  "notes": "dictation-app v1.9.85: приложение завершается после «Выход» и обновления"
 }
