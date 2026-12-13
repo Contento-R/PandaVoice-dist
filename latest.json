@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.81",
-  "name": "PandaVoiceApp-v1.9.81-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.81/PandaVoiceApp-v1.9.81-update.zip",
-  "sha256": "1a56aea3c85f3a203421789ee605bb8b0b4437c6afff1b9c4fd80c33f35ea313",
-  "notes": "dictation-app v1.9.81: замер на своём голосе по проверочным фразам"
+  "version": "v1.9.82",
+  "name": "PandaVoiceApp-v1.9.82-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.82/PandaVoiceApp-v1.9.82-update.zip",
+  "sha256": "3246e1ae695a727e1e225269763113b2ef559b323b89145dabb653299bb9a32b",
+  "notes": "dictation-app v1.9.82: перепроход целиком не отменяется из-за завышенной оценки скорости"
 }
