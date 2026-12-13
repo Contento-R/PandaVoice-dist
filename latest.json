@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.88",
-  "name": "PandaVoiceApp-v1.9.88-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.88/PandaVoiceApp-v1.9.88-update.zip",
-  "sha256": "218a9bcef7f03591d859503538f1488a555ecc800d90ecf4ebc2a3f959bcdb46",
-  "notes": "dictation-app v1.9.88: панель живого транскрипта в стиле капсулы"
+  "version": "v1.9.89",
+  "name": "PandaVoiceApp-v1.9.89-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.89/PandaVoiceApp-v1.9.89-update.zip",
+  "sha256": "fa3d7cd2f7e4fbb2c7433c64a42967cff969afc124cd9cb0e6431647360711b6",
+  "notes": "dictation-app v1.9.89: живой транскрипт с черновиком фразы и итогом, включён у всех"
 }
