@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.79",
-  "name": "PandaVoiceApp-v1.9.79-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.79/PandaVoiceApp-v1.9.79-update.zip",
-  "sha256": "abeadfb0baa14e445596ad511b81c650a581a3a6c4265a1b87a8ae65915ac9b6",
-  "notes": "dictation-app v1.9.79: перепроход без швов после остановки"
+  "version": "v1.9.80",
+  "name": "PandaVoiceApp-v1.9.80-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.80/PandaVoiceApp-v1.9.80-update.zip",
+  "sha256": "4467efa288b72e265d06ae49944550546a3da4555d158466eb6e283e5a8b9a5e",
+  "notes": "dictation-app v1.9.80: стандартная модель — GigaAM v4"
 }
