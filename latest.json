@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.78",
-  "name": "PandaVoiceApp-v1.9.78-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.78/PandaVoiceApp-v1.9.78-update.zip",
-  "sha256": "b2d1a8a54a7637a18ea75c74001d43a906edcd5fc505eeab11529229a45244ef",
-  "notes": "dictation-app v1.9.78: замер «стоп → вставка» и запуск без сети"
+  "version": "v1.9.79",
+  "name": "PandaVoiceApp-v1.9.79-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.79/PandaVoiceApp-v1.9.79-update.zip",
+  "sha256": "abeadfb0baa14e445596ad511b81c650a581a3a6c4265a1b87a8ae65915ac9b6",
+  "notes": "dictation-app v1.9.79: перепроход без швов после остановки"
 }
