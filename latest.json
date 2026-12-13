@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.80",
-  "name": "PandaVoiceApp-v1.9.80-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.80/PandaVoiceApp-v1.9.80-update.zip",
-  "sha256": "4467efa288b72e265d06ae49944550546a3da4555d158466eb6e283e5a8b9a5e",
-  "notes": "dictation-app v1.9.80: стандартная модель — GigaAM v4"
+  "version": "v1.9.81",
+  "name": "PandaVoiceApp-v1.9.81-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.81/PandaVoiceApp-v1.9.81-update.zip",
+  "sha256": "1a56aea3c85f3a203421789ee605bb8b0b4437c6afff1b9c4fd80c33f35ea313",
+  "notes": "dictation-app v1.9.81: замер на своём голосе по проверочным фразам"
 }
