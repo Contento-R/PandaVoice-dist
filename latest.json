@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.92",
-  "name": "PandaVoiceApp-v1.9.92-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.92/PandaVoiceApp-v1.9.92-update.zip",
-  "sha256": "b291faf523b08247b683cdd940873df540ba5b9603f16df8d0377ceb22a8432b",
-  "notes": "dictation-app v1.9.92: мгновенная замена по F8 через UI Automation"
+  "version": "v1.9.93",
+  "name": "PandaVoiceApp-v1.9.93-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.93/PandaVoiceApp-v1.9.93-update.zip",
+  "sha256": "fe951e4d86364b48097c325219bafb497599f17a04fb46a43bfdcb8ca1c9cd7c",
+  "notes": "dictation-app v1.9.93: пачки А и Б — скорость, надёжность, тесты перед выпуском"
 }
