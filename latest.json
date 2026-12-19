@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.100",
-  "name": "PandaVoiceApp-v1.9.100-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.100/PandaVoiceApp-v1.9.100-update.zip",
-  "sha256": "f62edca65d310c85cd6b5ec7d5ea941f918c0adb3ff693f712304e22d6c9563f",
-  "notes": "dictation-app v1.9.100: цвет полосы в инкогнито и объявление после него"
+  "version": "v1.9.101",
+  "name": "PandaVoiceApp-v1.9.101-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.101/PandaVoiceApp-v1.9.101-update.zip",
+  "sha256": "0debccf6a37ffaefd9e0475316a26f004902cfa69be5239864df1d70ff54e4e7",
+  "notes": "dictation-app v1.9.101: удаление отдельных записей истории"
 }
