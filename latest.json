@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.98",
-  "name": "PandaVoiceApp-v1.9.98-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.98/PandaVoiceApp-v1.9.98-update.zip",
-  "sha256": "fc5ac613c8ef14ae5e15358c10e835f13fa090e7f9f034b4def1b42b1129447d",
-  "notes": "dictation-app v1.9.98: режим инкогнито"
+  "version": "v1.9.99",
+  "name": "PandaVoiceApp-v1.9.99-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.99/PandaVoiceApp-v1.9.99-update.zip",
+  "sha256": "cb6f749a525a8efdf15765b777cc894827db4248a3b3666483a70673281a5682",
+  "notes": "dictation-app v1.9.99: горячая клавиша инкогнито и значок шляпа с очками"
 }
