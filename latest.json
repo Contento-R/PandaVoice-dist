@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.94",
-  "name": "PandaVoiceApp-v1.9.94-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.94/PandaVoiceApp-v1.9.94-update.zip",
-  "sha256": "0c7d301f242c9a940e7c566e37d322ed265e821d6c397f2b40f243300e670ba5",
-  "notes": "dictation-app v1.9.94: установщики ставят torch ниже 2.16"
+  "version": "v1.9.95",
+  "name": "PandaVoiceApp-v1.9.95-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.95/PandaVoiceApp-v1.9.95-update.zip",
+  "sha256": "e7f9fc904db0d219155794f15343fc981915bee34c5debabef2f0f892ca4265e",
+  "notes": "dictation-app v1.9.95: быстрый запуск, F8 в терминале без Ctrl+C, границы версий"
 }
