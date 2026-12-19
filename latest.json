@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.97",
-  "name": "PandaVoiceApp-v1.9.97-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.97/PandaVoiceApp-v1.9.97-update.zip",
-  "sha256": "f37beb8a2f71ad0eb1f7e0298725d8e692ac24440359f1a490fdacfaa2ece8df",
-  "notes": "dictation-app v1.9.97: GigaAM через ONNX int8 по галочке (выкл.)"
+  "version": "v1.9.98",
+  "name": "PandaVoiceApp-v1.9.98-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.98/PandaVoiceApp-v1.9.98-update.zip",
+  "sha256": "fc5ac613c8ef14ae5e15358c10e835f13fa090e7f9f034b4def1b42b1129447d",
+  "notes": "dictation-app v1.9.98: режим инкогнито"
 }
