@@ -1,7 +1,7 @@
 {
-  "version": "v1.9.95",
-  "name": "PandaVoiceApp-v1.9.95-update.zip",
-  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.95/PandaVoiceApp-v1.9.95-update.zip",
-  "sha256": "e7f9fc904db0d219155794f15343fc981915bee34c5debabef2f0f892ca4265e",
-  "notes": "dictation-app v1.9.95: быстрый запуск, F8 в терминале без Ctrl+C, границы версий"
+  "version": "v1.9.96",
+  "name": "PandaVoiceApp-v1.9.96-update.zip",
+  "url": "https://github.com/Contento-R/PandaVoice-dist/releases/download/v1.9.96/PandaVoiceApp-v1.9.96-update.zip",
+  "sha256": "19a5f91f1412f3860fb3996b1b695dad134d783e25ee2c1c98a7333abf8bfc39",
+  "notes": "dictation-app v1.9.96: Аура без скрытого классического окна"
 }
